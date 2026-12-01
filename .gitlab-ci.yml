@@ -24,10 +24,10 @@ variables:
 
 include:
   - project: "apigov/gitlabci"
-    ref: $GITLAB_CICD_BLUE
+    ref: $GITLAB_CICD_GREEN
     file: "/.gitlab-ci-sonar.yml"
   - project: "apigov/security/gitlabci"
-    ref: $SECURITY_CICD_BLUE
+    ref: $SECURITY_CICD_GREEN
     file:
       - "/.gitlab-ci-blackduck.yml"
       - "/.gitlab-ci-cxone.yml"
