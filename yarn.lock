@@ -15,6 +15,19 @@
     snooplogg "^3.0.2"
     source-map-support "^0.5.21"
 
+"@axway/amplify-request@^4.0.2":
+  version "4.1.0"
+  resolved "https://registry.yarnpkg.com/@axway/amplify-request/-/amplify-request-4.1.0.tgz#2b26dbf4f2ed99ed0f399080cdbe4c4cdeadcc44"
+  integrity sha512-a+QDdhodXCa1+9UheQXpVikUMLAHVFpLKfJML18tRtvA4D0OF2NtCGE4RwygM7p2kg4PQY38VVymOooLp4Eu9Q==
+  dependencies:
+    "@axway/amplify-utils" "^2.1.0"
+    got "^11.8.5"
+    http-proxy-agent "^5.0.0"
+    https-proxy-agent "^5.0.1"
+    pretty-bytes "^5.6.0"
+    snooplogg "^5.1.0"
+    source-map-support "^0.5.21"
+
 "@axway/amplify-utils@^1.0.16":
   version "1.0.16"
   resolved "https://registry.yarnpkg.com/@axway/amplify-utils/-/amplify-utils-1.0.16.tgz#734060ef4124c8f37160bafacd8fafa994b3ac48"
@@ -22,6 +35,16 @@
   dependencies:
     lodash.get "^4.4.2"
     lodash.set "^4.3.2"
+    semver "^7.3.7"
+    source-map-support "^0.5.21"
+    tmp "^0.2.1"
+
+"@axway/amplify-utils@^2.1.0":
+  version "2.1.0"
+  resolved "https://registry.yarnpkg.com/@axway/amplify-utils/-/amplify-utils-2.1.0.tgz#bb753d86e8e6150370140505881f646343685ac2"
+  integrity sha512-x6VHWtF5d8ZZdMK/RAvRjp17QJBBpDJb7vFy8g/OpPtIS5WXMvtPsMuRPBr7pkjkQbG+1nrwNiw9LzcQOyHQwA==
+  dependencies:
+    lodash "^4.17.21"
     semver "^7.3.7"
     source-map-support "^0.5.21"
     tmp "^0.2.1"
@@ -8206,11 +8229,6 @@ uuid@^8.3.2:
   version "8.3.2"
   resolved "https://registry.yarnpkg.com/uuid/-/uuid-8.3.2.tgz#80d5b5ced271bb9af6c445f21a1a04c606cefbe2"
   integrity sha512-+NYs2QeMWy+GWFOEm9xnn6HCDp0l7QBD7ml8zLUmJ+93Q5NF0NocErnwkTkXVFNiX3/fpC6afS8Dhb/gz7R7eg==
-
-v8-compile-cache@^2.3.0:
-  version "2.4.0"
-  resolved "https://registry.yarnpkg.com/v8-compile-cache/-/v8-compile-cache-2.4.0.tgz#cdada8bec61e15865f05d097c5f4fd30e94dc128"
-  integrity sha512-ocyWc3bAHBB/guyqJQVI5o4BZkPhznPYUG2ea80Gond/BgNWpap8TOmLSeeQG7bnh2KMISxskdADG59j7zruhw==
 
 v8-to-istanbul@^9.0.0:
   version "9.3.0"
