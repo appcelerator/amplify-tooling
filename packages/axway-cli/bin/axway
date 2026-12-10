@@ -8,5 +8,4 @@ if (a < x || (a === x && (b < y || (b === y && c < z)))) {
 	process.exit(1);
 }
 
-import ('v8-compile-cache');
 import ('../dist/main.js');
