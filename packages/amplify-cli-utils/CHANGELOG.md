@@ -1,3 +1,8 @@
+# v7.0.1 (Dec 17, 2026)
+
+- chore: Fixed Issue with package install in 'axway-cli-pm' package.
+  ([APIGOV-34472](https://axway-prd.atlassian.net/jira/browse/APIGOV-34472))
+
 # v7.0.0 (Nov 16, 2026)
 
 - BREAKING CHANGE: Node.js version upgrade to 22.22.2 (minimum) and Security Updates.
